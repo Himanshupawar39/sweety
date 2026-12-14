@@ -1,0 +1,30 @@
+@'
+# Dependencies
+node_modules/
+client/node_modules/
+
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+client/.env*
+server/.env*
+
+# Local Neon configuration
+.neon
+
+# Build files
+dist/
+client/dist/
+build/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+'@ | Set-Content .gitignore
